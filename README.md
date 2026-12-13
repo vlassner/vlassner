@@ -1,6 +1,6 @@
 # Hi, I'm Victoria Lassner
 
-🎓 I'm a recent Computer Science and Data Science and Machine Learning graduate at **MSU Denver**. I am currently working to get into a Masters program in Aerospace Engineering.
+I'm a recent Computer Science and Data Science and Machine Learning graduate at **MSU Denver**. I am currently taking undergraduate classes in Mechanical engineering to get into a Masters program in Aerospace Engineering.
 
 ---
 
